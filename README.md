@@ -152,8 +152,8 @@ flowchart LR
 ## GitHub at a Glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abzoty&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9&rank_icon=github" alt="Abzoty's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abzoty&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9" alt="Most used languages on Abzoty's public repositories" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Abzoty&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9&rank_icon=github" alt="Abzoty's GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abzoty&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9" alt="Most used languages on Abzoty's public repositories" />
   <br />
   <img height="165" src="https://streak-stats.demolab.com?user=Abzoty&theme=github-dark-blue&hide_border=true" alt="Abzoty's GitHub contribution streak" />
 </div>
