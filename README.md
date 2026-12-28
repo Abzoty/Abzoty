@@ -74,7 +74,11 @@ I build practical software across the stack: backend APIs and relational data mo
     <td><b>Data &amp; ML</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,sklearn&perline=4" alt="PostgreSQL, SQLite, Firebase, scikit-learn"  />
-      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+      <img src="https://camo.githubusercontent.com/6ba8512d7eb275bfe12af8ab7cff4154c0c5c915de28422125649f030a782e79/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e406c61746573742f69636f6e732f6d6963726f736f667473716c7365727665722f6d6963726f736f667473716c7365727665722d6f726967696e616c2e737667"
+  alt="Microsoft SQL Server"
+  width="48"
+  height="48"
+/>
     </td>
   </tr>
   <tr>
